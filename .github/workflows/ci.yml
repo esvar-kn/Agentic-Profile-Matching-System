@@ -24,6 +24,12 @@ jobs:
           python -m pip install --upgrade pip
           if [ -f requirements.lock ]; then pip install -r requirements.lock; else pip install -r requirements.txt; fi
 
+      # The lockfile is what CI installs; a package added to requirements.txt but
+      # never locked would otherwise surface as a confusing collection error.
+      - name: Verify the lockfile is complete
+        run: |
+          python -c "import src.cli, src.session, src.agents.graph; print('all app imports resolve from the lock')"
+
       - name: Cache embedding model
         uses: actions/cache@v4
         with:
