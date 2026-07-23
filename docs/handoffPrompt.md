@@ -190,7 +190,7 @@ Logs must go to **stderr**; stdout belongs to the interface.
   resembling real recruiting use this is GDPR-relevant: retention, redaction in
   exports, and the fact that resume text is sent to a third-party LLM API. Raise
   it; do not silently add redaction, which would change matching behaviour.
-- **Secret rotation.** `.env` holds a live Groq key (`gsk_Bz…`). It previously sat
+- **Secret rotation.** `.env` holds a live Groq key. It previously sat
   in a Docker build context. The user has been told to rotate it and has not
   confirmed. Remind, do not attempt to rotate it yourself.
 
