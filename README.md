@@ -198,3 +198,23 @@ To smoke-test the CLI against the real Groq API with a scripted input sequence:
 ```bash
 ./test_cli.sh
 ```
+
+### Static analysis
+
+There is no CI: this is a single-user local tool, so clean-install
+reproducibility has no consumer and a red badge would be pure noise. The quality
+gates are local, and all four are green:
+
+```bash
+python3 -m pytest && ruff check . && mypy src/ scripts/ config/ --ignore-missing-imports
+```
+
+`ruff` and `mypy` are development tools, deliberately absent from
+`requirements.txt`:
+```bash
+pip install ruff mypy
+```
+
+Type checking earns its place here — `mypy` catches undefined names and
+`TypedDict` keys that are read but never declared, a class of defect a passing
+test suite will happily hide.

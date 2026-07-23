@@ -1,9 +1,9 @@
-# Shortlist Dependencies Specification
-# For reproducible production installs, use the exact lockfile:
-#   pip install -r requirements.lock
+# Shortlist dependencies.
 #
-# To upgrade packages, update the ranges below and regenerate the lockfile:
-#   pip install -r requirements.txt --upgrade && pip freeze > requirements.lock
+#   pip install -r requirements.txt
+#
+# Direct dependencies only, with lower bounds. Anything imported by src/ must be
+# declared here rather than relied on transitively.
 
 # Agent orchestration
 langgraph>=0.0.10
