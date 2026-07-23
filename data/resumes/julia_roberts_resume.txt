@@ -1,0 +1,17 @@
+JULIA ROBERTS
+Fullstack Developer | Email: julia.r@email.com
+
+Summary:
+Full-stack developer with 5 years of experience developing responsive web applications using Python, Django, PostgreSQL, and React.
+
+Education:
+B.S. in Information Systems, NYU, 2021
+
+Skills:
+Python, Django, Flask, PostgreSQL, React, JavaScript, HTML, CSS, Git
+
+Work Experience:
+Fullstack Developer at Portal Tech (2021 - Present)
+- Designed and built user facing portals with Django backend and React frontend.
+- Structured relational databases in PostgreSQL.
+- Developed REST endpoints.

@@ -1,0 +1,17 @@
+TONY STARK
+Principal Systems Engineer | Email: tony.s@email.com
+
+Summary:
+Renowned software architect and hardware systems expert with 12 years of experience designing cloud-connected IoT devices, embedded C++ systems, and Python APIs.
+
+Education:
+Ph.D. in Engineering, MIT, 2014
+
+Skills:
+Python, C++, Robotics, AWS, IoT, Embedded Systems, Git
+
+Work Experience:
+Lead Architect at Stark Industries (2014 - Present)
+- Programmed embedded microcontrollers in C++ for smart devices.
+- Integrated cloud backend pipelines using AWS IoT and Python serverless tools.
+- Coordinated custom hardware driver development.

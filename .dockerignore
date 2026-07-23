@@ -1,0 +1,29 @@
+# Secrets must never enter the build context
+.env
+
+# VCS and local tooling
+.git/
+.gitignore
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Not needed at runtime
+docs/
+tests/
+test_cli.sh
+README.md
+
+# Rebuilt inside the container on first run
+data/vector_store/

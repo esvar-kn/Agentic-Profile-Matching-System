@@ -1,0 +1,48 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.coverage
+htmlcov/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyright_cache/
+
+# Packaging artifacts (created by `pip install -e .`)
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# System / IDE settings
+.vscode/
+.idea/
+.DS_Store
+
+# Local secrets config
+.env
+
+# Generated Local Databases
+data/vector_store/
+
+# Generated CLI test transcripts
+tests/cli_test_output.txt
+
+# Exported reports and transcripts
+data/reports/
+
+# Session state, notes and saved JDs. These contain resume-derived text and LLM
+# assessments of real people -- local-only, never committed.
+data/sessions.db
+data/sessions.db-*
+data/candidate_notes.json
+data/job_descriptions/

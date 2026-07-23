@@ -1,0 +1,17 @@
+DIANA PRINCE
+Data Analyst | Email: diana.p@email.com | Phone: 555-0789
+
+Summary:
+Results-driven Data Analyst with 2 years of experience building Tableau dashboards, running SQL queries, and cleaning dataset records using Python and Pandas.
+
+Education:
+B.A. in Mathematics, University of Texas, 2024
+
+Skills:
+SQL, Tableau, Excel, Python, Pandas, Data Analysis, Matplotlib
+
+Work Experience:
+Data Analyst at Market Insights Inc (2024 - Present)
+- Built live Tableau metrics dashboard for C-suite tracking.
+- Optimized PostgreSQL queries, cutting dashboard loading latency by 50%.
+- Extracted and cleaned customer behavior datasets using Python Pandas.

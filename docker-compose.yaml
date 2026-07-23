@@ -1,0 +1,17 @@
+services:
+  shortlist:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: shortlist:latest
+    container_name: shortlist
+    volumes:
+      - ./data:/app/data
+    env_file:
+      - .env
+    environment:
+      # Terminal palette: dark (default), light, or mono. NO_COLOR also works.
+      - SHORTLIST_THEME=${SHORTLIST_THEME:-dark}
+    stdin_open: true
+    tty: true
+    restart: "no"

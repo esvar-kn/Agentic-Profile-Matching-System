@@ -1,0 +1,17 @@
+PEGGY CARTER
+Business Analyst | Email: peggy.c@email.com
+
+Summary:
+Detail-oriented analyst with 6 years of experience mapping requirements, querying databases with SQL, and building business spreadsheets in Excel.
+
+Education:
+B.S. in Business Administration, Georgetown University, 2020
+
+Skills:
+SQL, Excel, Python, Business Analysis, Requirements Gathering, Agile
+
+Work Experience:
+Senior Business Analyst at Strategic Solutions (2020 - Present)
+- Bridged communication between software engineers and product owners.
+- Structured clean database queries in SQL Server.
+- Drafted specifications sheets for product changes.

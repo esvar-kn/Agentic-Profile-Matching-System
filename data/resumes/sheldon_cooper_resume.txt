@@ -1,0 +1,17 @@
+SHELDON COOPER
+Principal Scientist | Email: sheldon.c@email.com
+
+Summary:
+Distinguished research engineer with 15 years of experience constructing complex algorithms, physics simulations, and high-performance applications in C++.
+
+Education:
+Ph.D. in Physics, Caltech, 2011
+
+Skills:
+C++, Python, Linux, High-Performance Computing, Algorithms, Statistics
+
+Work Experience:
+Principal Software Engineer at Caltech Laboratories (2011 - Present)
+- Developed C++ high-performance data processing pipelines.
+- Structured numerical simulation engines in Linux environments.
+- Wrote predictive scientific scripts in Python.

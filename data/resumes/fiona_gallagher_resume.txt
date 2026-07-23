@@ -1,0 +1,17 @@
+FIONA GALLAGHER
+Backend Developer | Email: fiona.g@email.com
+
+Summary:
+Backend developer with 6 years of experience building secure enterprise server applications using Java, Spring Boot, and Hibernate.
+
+Education:
+B.Tech in Information Technology, IIT, 2020
+
+Skills:
+Java, Spring Boot, Spring Security, MySQL, Hibernate, JPA, REST APIs, JUnit
+
+Work Experience:
+Backend Engineer at FinTech Solutions (2020 - Present)
+- Constructed transaction processing microservices using Java and Spring Boot.
+- Maintained SQL queries in MySQL database layer.
+- Wrote extensive unit tests using JUnit.

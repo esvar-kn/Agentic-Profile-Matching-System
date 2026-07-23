@@ -1,0 +1,17 @@
+IAN MALCOLM
+Lead Data Scientist | Email: ian.m@email.com
+
+Summary:
+Senior analytics professional with 10 years of experience implementing predictive statistical modeling, data science methods, and analytics research.
+
+Education:
+Ph.D. in Mathematics, Columbia University, 2016
+
+Skills:
+R, Python, Statistics, Machine Learning, Data Modeling, SQL
+
+Work Experience:
+Lead Data Scientist at Predictive Corp (2016 - Present)
+- Built statistical forecasting models evaluating market changes.
+- Conducted custom data exploration using R and Python.
+- Mentored junior data analysts and engineers.

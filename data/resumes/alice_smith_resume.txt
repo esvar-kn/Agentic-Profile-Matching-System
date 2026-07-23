@@ -1,0 +1,20 @@
+ALICE SMITH
+Email: alice.smith@email.com | Phone: 555-0192 | Web: github.com/alicesmith
+
+Summary:
+Energetic Frontend Developer with 5 years of professional experience building responsive web applications using React and Node.js.
+
+Education:
+B.S. in Computer Science, University of California, 2021
+
+Skills:
+React, JavaScript, Node.js, Express, MongoDB, HTML, CSS, Git, Jest
+
+Work Experience:
+Frontend Developer at Tech Corp (2022 - Present)
+- Led frontend migration to React 18, improving page load speeds by 25%.
+- Maintained REST APIs built in Node.js and Express.
+- Wrote clean, well-tested code using Jest.
+
+Junior Web Developer at StartUp Hub (2021 - 2022)
+- Built interactive dashboard interfaces using vanilla JavaScript and HTML/CSS.

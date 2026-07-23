@@ -1,0 +1,20 @@
+BOB JONES
+DevOps Engineer | Email: bob.jones@email.com | Phone: 555-0245
+
+Summary:
+Infrastructure and cloud systems engineer with 7 years of experience automating server deployments, managing AWS cloud operations, and maintaining production Kubernetes environments.
+
+Education:
+M.S. in Software Engineering, Boston University, 2019
+
+Skills:
+Kubernetes, Docker, AWS, Terraform, Linux, Bash, Python, CI/CD, Git
+
+Work Experience:
+Senior DevOps Engineer at Cloud Scale Ltd (2021 - Present)
+- Automated AWS multi-region deployments using Terraform.
+- Built and maintained production Kubernetes clusters hosting 50+ microservices.
+- Created CI/CD deployment pipelines using GitHub Actions.
+
+Systems Administrator at Server Works (2019 - 2021)
+- Managed Linux database servers and automated backups using Bash and Python.

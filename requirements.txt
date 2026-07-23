@@ -1,0 +1,36 @@
+# Shortlist Dependencies Specification
+# For reproducible production installs, use the exact lockfile:
+#   pip install -r requirements.lock
+#
+# To upgrade packages, update the ranges below and regenerate the lockfile:
+#   pip install -r requirements.txt --upgrade && pip freeze > requirements.lock
+
+# Agent orchestration
+langgraph>=0.0.10
+# Durable sessions: the CLI persists graph state across restarts.
+langgraph-checkpoint-sqlite>=2.0.0
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-groq>=0.1.0
+
+# Retrieval stack. langchain-text-splitters and langchain-huggingface are imported
+# directly by src/services/rag_search.py and must be declared, not relied on
+# transitively through langchain.
+langchain-community>=0.0.10
+langchain-text-splitters>=0.0.1
+langchain-huggingface>=0.1.0
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+
+# Document parsing
+pypdf>=3.17.0
+docx2txt>=0.8
+
+# Terminal UI
+rich>=13.0.0
+
+# Config, tokenisation, tests
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+tiktoken>=0.5.0
+pytest>=7.4.0

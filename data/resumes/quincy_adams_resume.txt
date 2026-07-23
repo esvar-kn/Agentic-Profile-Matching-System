@@ -1,0 +1,17 @@
+QUINCY ADAMS
+Software Engineer | Email: quincy.a@email.com
+
+Summary:
+Backend developer with 8 years of experience building secure enterprise server applications using C#, .NET Core, and Entity Framework on AWS/Azure.
+
+Education:
+B.S. in Information Technology, Harvard Extension, 2018
+
+Skills:
+C#, .NET Core, SQL Server, Entity Framework, Azure, ASP.NET, Git
+
+Work Experience:
+Senior Backend Engineer at Enterprise Corp (2018 - Present)
+- Developed transaction backends with C# and .NET Core.
+- Managed SQL database layers in SQL Server.
+- Deployed microservices to Microsoft Azure cloud.

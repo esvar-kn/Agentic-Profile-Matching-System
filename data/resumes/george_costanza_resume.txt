@@ -1,0 +1,17 @@
+GEORGE COSTANZA
+Web Developer | Email: george.c@email.com
+
+Summary:
+Full-stack web developer with 8 years of experience building custom Content Management Systems (CMS) and e-commerce platforms using PHP and Laravel.
+
+Education:
+Associate Degree in Information Technology, Queens College, 2018
+
+Skills:
+PHP, Laravel, HTML, CSS, MySQL, JavaScript, jQuery, Git
+
+Work Experience:
+Senior PHP Developer at Web Masters Ltd (2018 - Present)
+- Developed and maintained Laravel web applications.
+- Configured MySQL database schemas and API integrations.
+- Coordinated custom front-end modules with jQuery and CSS.

@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortlist"
+version = "0.1.0"
+description = "Agentic Profile Matching System for Recruiters"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Shortlist Team" }
+]
+dependencies = [
+    "langgraph>=0.0.10",
+    "langchain>=0.1.0",
+    "langchain-core>=0.1.0",
+    "langchain-groq>=0.1.0",
+    "langchain-community>=0.0.10",
+    "langchain-text-splitters>=0.0.1",
+    "langchain-huggingface>=0.1.0",
+    "sentence-transformers>=2.2.2",
+    "faiss-cpu>=1.7.4",
+    "pypdf>=3.17.0",
+    "docx2txt>=0.8",
+    "rich>=13.0.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "tiktoken>=0.5.0",
+]
+
+[project.scripts]
+shortlist = "src.cli:main"
+
+[tool.setuptools]
+packages = ["src", "src.agents", "src.services", "src.tools", "config"]
+
+[tool.pyright]
+# Consolidated here from a former pyrightconfig.json. Pyright prefers a standalone
+# pyrightconfig.json when one exists, which silently shadowed this section.
+include = ["src", "tests", "scripts", "config"]
+extraPaths = ["."]
+pythonVersion = "3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::FutureWarning",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+# E501 (line-too-long) is not enforced. This codebase is dominated by LLM prompt
+# strings and pydantic Field(description=...) text, where hard-wrapping hurts
+# readability more than the long line does. The rules that catch actual defects
+# -- F401 dead imports, F841 dead locals, W-series whitespace -- stay on; F841 is
+# what surfaces bugs like an assigned-but-unused API response.
+ignore = ["E501"]

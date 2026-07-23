@@ -1,0 +1,17 @@
+EVAN WRIGHT
+iOS Software Engineer | Email: evan.w@email.com
+
+Summary:
+iOS developer with 4 years of experience building and publishing mobile applications using Swift, SwiftUI, and Xcode.
+
+Education:
+B.S. in Computer Science, Georgia Tech, 2022
+
+Skills:
+Swift, Objective-C, iOS, SwiftUI, Xcode, CocoaPods, REST APIs, Git
+
+Work Experience:
+iOS Developer at Mobile Tech (2022 - Present)
+- Developed and launched 3 commercial iOS apps on the App Store using SwiftUI.
+- Refactored legacy Objective-C app sections to modern Swift code.
+- Integrated offline storage pipelines and REST APIs.

@@ -1,0 +1,17 @@
+LAURA CROFT
+Game Developer | Email: laura.c@email.com
+
+Summary:
+C++ game developer with 4 years of experience writing robust rendering engines and game logic scripts inside Unreal Engine.
+
+Education:
+B.S. in Software Engineering, University of Utah, 2022
+
+Skills:
+C++, Unreal Engine, OpenGL, Math, Game Design, Git, SVN
+
+Work Experience:
+Game Programmer at Quest Studios (2022 - Present)
+- Programmed user interaction and physics modules in C++ for Unreal Engine games.
+- Optimized rendering paths in OpenGL.
+- Coordinated game design plans.

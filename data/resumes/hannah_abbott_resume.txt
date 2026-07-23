@@ -1,0 +1,17 @@
+HANNAH ABBOTT
+Systems Software Engineer | Email: hannah.a@email.com
+
+Summary:
+Self-taught backend programmer with 3 years of experience writing high-performance network utilities in Rust and Go.
+
+Education:
+Self-taught developer, Certified Systems Engineer, 2023
+
+Skills:
+Rust, WebAssembly, Go, Docker, PostgreSQL, REST APIs, Git
+
+Work Experience:
+Systems Programmer at Net Core (2023 - Present)
+- Re-wrote high-load network proxies in Rust, reducing memory footprint by 80%.
+- Developed backend service tools in Go.
+- Packaged services into Docker containers.

@@ -1,0 +1,17 @@
+URSULA BUFFAY
+Junior Web Developer | Email: ursula.b@email.com
+
+Summary:
+Aspiring frontend developer with 1.5 years of practice building user interfaces using React, JavaScript, and Node.js.
+
+Education:
+Certificate in Fullstack Web Development, Bootcamp Hub, 2024
+
+Skills:
+JavaScript, Node.js, React, MongoDB, Express, HTML, CSS, Git
+
+Work Experience:
+Junior Frontend Developer at Friends Coding (2024 - Present)
+- Constructed responsive web pages in React.
+- Coded REST APIs in Node.js.
+- Maintained MongoDB database documents.

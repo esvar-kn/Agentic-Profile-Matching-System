@@ -1,0 +1,17 @@
+NANCY DREW
+Information Security Analyst | Email: nancy.d@email.com
+
+Summary:
+Security specialist with 3 years of experience monitoring networks, performing penetration testing, and validating compliance boundaries.
+
+Education:
+B.S. in Cyber Security, Purdue University, 2023
+
+Skills:
+Cyber Security, Wireshark, Linux, Python, Penetration Testing, Firewalls, Networking
+
+Work Experience:
+Security Analyst at Safe Net Inc (2023 - Present)
+- Maintained firewall rules and monitored network traffic using Wireshark.
+- Conducted penetration tests on external company assets using Python scripts.
+- Drafted compliance audit sheets.

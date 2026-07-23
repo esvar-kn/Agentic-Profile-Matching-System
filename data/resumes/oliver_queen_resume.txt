@@ -1,0 +1,17 @@
+OLIVER QUEEN
+Frontend Developer | Email: oliver.q@email.com
+
+Summary:
+Junior Frontend Developer with 2 years of experience crafting interactive user interfaces using Vue.js and modern CSS structures.
+
+Education:
+B.S. in Computer Science, Seattle University, 2024
+
+Skills:
+HTML, CSS, JavaScript, Vue.js, Git, Bootstrap
+
+Work Experience:
+Junior Web Developer at Green Arrow Tech (2024 - Present)
+- Built web pages utilizing Vue.js framework.
+- Optimized layouts for mobile view responsiveness.
+- Maintained git branching workflow.

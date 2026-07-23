@@ -1,0 +1,17 @@
+KEVIN BACON
+Senior Ruby Developer | Email: kevin.b@email.com
+
+Summary:
+Veteran web engineer with 9 years of experience designing, refactoring, and scaling application backends using Ruby on Rails.
+
+Education:
+B.A. in Communications, Northwestern University, 2017
+
+Skills:
+Ruby on Rails, Ruby, JavaScript, PostgreSQL, Docker, Redis, REST APIs, Git
+
+Work Experience:
+Lead Software Engineer at Rails Shop (2017 - Present)
+- Maintained and scaled e-commerce platform built on Rails.
+- Optimized query speeds using PostgreSQL indexing and Redis caching.
+- Maintained Docker configurations.

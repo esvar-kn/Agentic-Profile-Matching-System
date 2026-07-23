@@ -1,0 +1,17 @@
+MICHAEL SCOTT
+Product Manager | Email: michael.s@email.com
+
+Summary:
+Experienced team leader and agile practitioner with 12 years of experience directing product design pipelines, leading standups, and managing scrum processes.
+
+Education:
+B.A. in English, Penn State, 2014
+
+Skills:
+Management, Leadership, Agile, Scrum, Jira, Confluence, Communication
+
+Work Experience:
+Senior Product Manager at Paper Media (2014 - Present)
+- Coordinated cross-functional teams of software engineers and designers.
+- Managed sprints and product backlogs inside Jira.
+- Led daily standups and sprint planning sessions.

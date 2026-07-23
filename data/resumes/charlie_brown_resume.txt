@@ -1,0 +1,17 @@
+CHARLIE BROWN
+Machine Learning Engineer | Email: charlie.b@email.com
+
+Summary:
+AI researcher and software developer with 3 years of post-doctorate experience constructing deep learning architectures and ML pipelines in Python.
+
+Education:
+Ph.D. in Artificial Intelligence, Stanford University, 2023
+
+Skills:
+Python, TensorFlow, PyTorch, scikit-learn, Machine Learning, Deep Learning, SQL
+
+Work Experience:
+Machine Learning Scientist at AI Labs (2023 - Present)
+- Developed and trained customized image classification models in PyTorch.
+- Scaled machine learning pipelines in cloud environments.
+- Utilized TensorFlow to build custom NLP sequence parsing algorithms.
